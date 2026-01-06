@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Fundo da seção de herói",
+      "imageUrl": "https://images.unsplash.com/photo-1667539916731-77aff54c447f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYXJiZXJzaG9wJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY3MjQ3NTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barbershop interior"
+    },
+    {
+      "id": "service-corte",
+      "description": "Imagem para o serviço de Corte Social",
+      "imageUrl": "https://images.unsplash.com/photo-1741345980697-f3c43eba44a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBzdHlsaXNoJTIwaGFpcmN1dHxlbnwwfHx8fDE3NjcyODc1NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man stylish haircut"
+    },
+    {
+      "id": "service-barba",
+      "description": "Imagem para o serviço de Barba Terapia",
+      "imageUrl": "https://images.unsplash.com/photo-1760004942894-edcdb71cd966?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBiZWFyZCUyMGdyb29taW5nfGVufDB8fHx8MTc2NzI4NzU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man beard grooming"
+    },
+    {
+      "id": "service-combo",
+      "description": "Imagem para o serviço de Combo Premium",
+      "imageUrl": "https://images.unsplash.com/photo-1720166067122-b5036f549ff9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBmcmVzaCUyMGhhaXJjdXQlMjBiZWFyZHxlbnwwfHx8fDE3NjcyODc1NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man fresh haircut beard"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar do cliente Carlos Almeida",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjcyMjcxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar do cliente João Pereira",
+      "imageUrl": "https://images.unsplash.com/photo-1583692331507-fc0bd348695d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBmYWNlfGVufDB8fHx8MTc2NzIwMjc3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man face"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar do cliente Lucas Ferreira",
+      "imageUrl": "https://images.unsplash.com/photo-1562124638-724e13052daf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMG1hbnxlbnwwfHx8fDE3NjcyODc2NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy man"
+    }
+  ]
+}
